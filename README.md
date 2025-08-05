@@ -16,7 +16,7 @@ Which genres perform best?
 What characteristics lead to box office success?
 ## 2.Data Understanding
 ### source: IMDB title basics, IMDB title Ratings, Box Office Mojo
-### columns used:title,studio,year,genres,averageratings,numvotes,domestic_gross, foreign_gross
+### columns used:title,studio,year,genres,averageratings,numvotes,domestic_gross, foreign_gross, worldwide_gross,gross_per_votes
 
 ##Descriptive statistics
 Average runtime - 100 mins
@@ -39,7 +39,10 @@ worldwide_gross - shows the primary success metric
   3. Merged datasets
   4. Created new features - worldwide_gross, gross_per_vote
   5. Used '.groupby()'
+  6. Data types fixed for numeric operations
 ## 4.Data analysis
+Correlation matrix: identified how genres,ratings and runtime relate to earnings
+Found extreme values and visualized them with boxplots
    ### Key findings
 1. Top performing genres are Sci-Fi, Adventure and Animation
 2. Most successful movies are  100-130 minutes long
